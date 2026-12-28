@@ -105,4 +105,23 @@ A comic-book styled Hangman game featuring an animated hand-drawn antihero, buil
 [![View Repository](https://img.shields.io/badge/-VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamparas-online/Guess-or-die-deadpool)
 [![Live Demo](https://img.shields.io/badge/-LIVE%20DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://guess-or-die-deadpool.vercel.app/)
 
+
+<h3>🕵️ Imposter Game</h3>
+
+<p>A pass-and-play party word game where everyone gets the secret word except the imposter, who only gets a hint. Built with HTML, CSS and JavaScript.</p>
+
+<p><b>Key Features</b></p>
+
+<ul>
+  <li>3 to 7 players with custom names</li>
+  <li>15 word genres with random selection</li>
+  <li>Flip-to-reveal secret cards</li>
+  <li>Sound effects and confetti</li>
+  <li>Mobile-friendly party design</li>
+</ul>
+
+<p>
+  <a href="https://github.com/iamparas-online/imposter-game"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"></a>
+  <a href="https://imposter-game-psi-nine.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"></a>
+</p>
 </div>
